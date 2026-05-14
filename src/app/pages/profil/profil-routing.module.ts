@@ -1,12 +1,11 @@
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
-
-import { ProfilPage } from './profil.page';
+import { ProfilePage } from './profil.page'; // Perbaikan di sini
 
 const routes: Routes = [
   {
     path: '',
-    component: ProfilPage
+    component: ProfilePage // Perbaikan di sini
   }
 ];
 
